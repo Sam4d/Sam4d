@@ -2,8 +2,6 @@
 
 I’m a Data Analyst at Onclusive with an M.A. in Economics. I build data pipelines and machine learning systems in Python and SQL. I’m especially interested in how to tell whether a model or workflow actually improves a decision.
 
-At Onclusive, I helped the US team adopt an LLM-assisted verification workflow that saves over an hour a day. My independent projects explore similar questions about reliability, from the cost of a false decline to the way syndicated news can distort a trend.
-
 ## Selected projects
 
 ### [Payment fraud scoring and ledger reconciliation](https://github.com/Sam4d/payment-fraud-ledger-engine)
